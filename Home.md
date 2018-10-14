@@ -8,6 +8,7 @@ First version of humiditysensor based on [Office plant monitor](https://www.myse
 * 1 RFM69HW 868Mhz
 [[images/humiditysensor.jpg]]
 # Raspberry gateway
+![Raspberry pi 2/3 connections](https://www.mysensors.org/uploads/57c1a876f40891c215911e40/image/RP2_Pinout-v2.png)
 [[images/raspberry-rfm69hw.jpg]]
 # Antenna construction
 According [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenna-length-for-868-and-433-mhz/5378/5), 868 MHz band is thus 299.792.458 / 868.000.000 = 34,54 cm. Half of this is 17,27 cm and a quarter is 8,63 cm. 
@@ -16,8 +17,8 @@ According [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenn
 * [Office plant monitor](https://www.mysensors.org/hardware/plant_monitor)
 * https://www.youtube.com/watch?v=tr07ZZI9iE8
 * https://www.mysensors.org/hardware/rpi-gw-nrf
-* https://www.mysensors.org/build/raspberry
+* [Raspberry pi as Gateway](https://www.mysensors.org/build/raspberry)
 * https://github.com/home-assistant/home-assistant
-* https://github.com/domoticz/domoticz
-* https://github.com/calaos
+* [DomoticZ](https://github.com/domoticz/domoticz)
+* [Calaos](https://github.com/calaos)
 * [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenna-length-for-868-and-433-mhz/5378/5)
