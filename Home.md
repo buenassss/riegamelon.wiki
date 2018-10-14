@@ -7,3 +7,5 @@ Welcome to the riegamelon wiki!
 * https://github.com/home-assistant/home-assistant
 * https://github.com/domoticz/domoticz
 * https://github.com/calaos
+# Images
+[[images/images/humiditysensor.jpg]]
