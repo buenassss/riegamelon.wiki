@@ -4,7 +4,7 @@ This project is based on [My Sensors](https://www.mysensors.org/)
 First version of humiditysensor based on [Office plant monitor](https://www.mysensors.org/hardware/plant_monitor)
 * Arduino nano 5V
 * 2 batteries CR2025 (3v+3v)
-* 1 humidity Sensor
+* 1 humidity Sensor connected to A0/A1 pins
 * 1 RFM69HW 868Mhz
 [[images/humiditysensor.jpg]]
 # Raspberry gateway
