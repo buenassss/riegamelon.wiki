@@ -8,4 +8,9 @@ Welcome to the riegamelon wiki!
 * https://github.com/domoticz/domoticz
 * https://github.com/calaos
 # Images
+First version of humiditysensor
+* Arduino nano 5V
+* 2 batteries CR2025 (3v+3v)
+* 1 humidity Sensor
+* 1 RFM69HW 868Mhz
 [[images/humiditysensor.jpg]]
