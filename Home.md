@@ -8,4 +8,4 @@ Welcome to the riegamelon wiki!
 * https://github.com/domoticz/domoticz
 * https://github.com/calaos
 # Images
-[[images/images/humiditysensor.jpg]]
+[[images/humiditysensor.jpg]]
