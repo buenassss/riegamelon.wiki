@@ -1,5 +1,6 @@
 Welcome to the riegamelon wiki!
 This project is based on [My Sensors](https://www.mysensors.org/)
+[[images/sensorEnPlanta.jpg]]
 # Humidity Sensor
 First version of humiditysensor based on [Office plant monitor](https://www.mysensors.org/hardware/plant_monitor)
 * Arduino nano 5V
