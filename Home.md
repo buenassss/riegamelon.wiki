@@ -44,6 +44,16 @@ And the final result is:
 # Antenna construction
 According [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenna-length-for-868-and-433-mhz/5378/5), 868 MHz band is thus 299.792.458 / 868.000.000 = 34,54 cm. Half of this is 17,27 cm and a quarter is 8,63 cm. You can use it a screw driver and some wire.
 [[images/antenna.jpg]]
+
+If you want to reduce power consumption, cut some lines to disable power led and/or power regulator.
+[Reduce power consumption](http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/)
+
+# Final result
+At the end, with two batteries and all components solded the final result is:
+[[images/sensor2pilas.jpg]]
+[[images/sensorEnPlanta.jpg]]
+Depends on your arduino version, you need one battery or two. 
+
 # References
 * [Office plant monitor](https://www.mysensors.org/hardware/plant_monitor)
 * https://www.youtube.com/watch?v=tr07ZZI9iE8
@@ -53,3 +63,4 @@ According [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenn
 * [DomoticZ](https://github.com/domoticz/domoticz)
 * [Calaos](https://github.com/calaos)
 * [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenna-length-for-868-and-433-mhz/5378/5)
+* [Reduce power consumption](http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/)
