@@ -64,4 +64,4 @@ Depends on your arduino version, you need one battery or two.
 * [DomoticZ](https://github.com/domoticz/domoticz)
 * [Calaos](https://github.com/calaos)
 * [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenna-length-for-868-and-433-mhz/5378/5)
-* [Reduce power consumption](http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/)
+* [Reduce power consumption](https://www.iot-experiments.com/arduino-pro-mini-power-consumption/)
