@@ -28,17 +28,17 @@ Connect your RFM69 to raspberry 2/3
 ![Raspberry pi 2/3 connections](https://www.mysensors.org/uploads/57c1a876f40891c215911e40/image/RP2_Pinout-v2.png)
 ![RFM69HW](https://www.mysensors.org/uploads/57c1a2411730a6c715b6b1b0/image/RFM69.png)
 
-| Raspberry | RFM69 | Color |
-| --- | --- | --- |
-| GND | GND | Black |
-| 3.3V	| VCC	| Red |
-| 24	| NSS	| Yellow |
-| 23	| SCK	| Green |
-| 19	| MOSI	| Blue |
-| 21	| MISO	| Violet |
-| 22	| DI00	| Gray |
-| | ANA	| Antenna* |
-| | RST	| Not used ** |
+| Raspberry | RFM69 | Arduino | Color |
+| --- | --- | --- | --- |
+| GND | GND | GND | Black |
+| 3.3V	| VCC	| 3.3V | Red |
+| 24	| NSS	| 10 | Yellow |
+| 23	| SCK	| 13 | Green |
+| 19	| MOSI	| 11 | Blue |
+| 21	| MISO	| 12 | Violet |
+| 22	| DI00	| DIO0 | Gray |
+| | ANA	| Antenna* | Antenna* |
+| | RST	| Not used ** | Not used ** |
 
 And the final result is:
 [[images/raspberry-rfm69hw.jpg]] 
