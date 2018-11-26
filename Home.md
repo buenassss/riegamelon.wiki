@@ -36,7 +36,7 @@ Connect your RFM69 to raspberry 2/3
 | 23	| SCK	| 13 | Green |
 | 19	| MOSI	| 11 | Blue |
 | 21	| MISO	| 12 | Violet |
-| 22	| DI00	| DIO0 | Gray |
+| 22	| DI00	| 2 | Gray |
 | | ANA	| Antenna* | Antenna* |
 | | RST	| Not used ** | Not used ** |
 
