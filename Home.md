@@ -1,6 +1,6 @@
 Welcome to the riegamelon wiki!
 This project is based on [My Sensors](https://www.mysensors.org/)
-[[images/sensorEnPlanta.jpg]]
+[[images/sensorlitium.jpg]]
 # Humidity Sensor
 First version of humiditysensor based on [Office plant monitor](https://www.mysensors.org/hardware/plant_monitor)
 * Arduino nano 3V
@@ -46,14 +46,17 @@ And the final result is:
 According [thethingsnetwork.org](https://www.thethingsnetwork.org/forum/t/antenna-length-for-868-and-433-mhz/5378/5), 868 MHz band is thus 299.792.458 / 868.000.000 = 34,54 cm. Half of this is 17,27 cm and a quarter is 8,63 cm. You can use it a screw driver and some wire.
 [[images/antenna.jpg]]
 
-If you want to reduce power consumption, please DON'T CUT the lines to disable power led and/or power regulator. You have to unsoldier it! and do the same for power led. If you cut the lines, you'll never download code to your arduino.
+If you want to reduce power consumption, please DON'T CUT the lines to disable power led and/or power regulator. You have to unsolder it! and do the same for power led. If you cut the lines, you'll never download code to your arduino.
 [Reduce power consumption](http://www.home-automation-community.com/arduino-low-power-how-to-run-atmega328p-for-a-year-on-coin-cell-battery/)
 
 # Final result
 At the end, with one litium battery and all components solded the final result is:
+[[images/sensorlitium.jpg]]
+
+# Other batteries
+With CR2025 I don't have enough mah and it only works for some minuts/1 hour. But I don't want to remove the photos :P
 [[images/sensor2pilas.jpg]]
-[[images/sensorEnPlanta.jpg]]
-Depends on your arduino version, you need one battery or two. 
+[[images/sensorEnPlanta.jpg]] 
 
 # References
 * [Office plant monitor](https://www.mysensors.org/hardware/plant_monitor)
