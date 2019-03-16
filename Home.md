@@ -58,6 +58,9 @@ With CR2025 I don't have enough mah and it only works for some minuts/1 hour. Bu
 [[images/sensor2pilas.jpg]]
 [[images/sensorEnPlanta.jpg]] 
 
+# Some recomendations
+Use sockets! It's very useful if you want to change your arduino or whatever. Maybe one day you will want to use for another things ;)
+
 # References
 * [Office plant monitor](https://www.mysensors.org/hardware/plant_monitor)
 * https://www.youtube.com/watch?v=tr07ZZI9iE8
