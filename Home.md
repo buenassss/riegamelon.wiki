@@ -53,11 +53,6 @@ If you want to reduce power consumption, please DON'T CUT the lines to disable p
 At the end, with one litium battery and all components solded the final result is:
 [[images/sensorlitium.jpg]]
 
-# Other batteries
-With CR2025 I don't have enough mah and it only works for some minuts/1 hour. But I don't want to remove the photos :P
-[[images/sensor2pilas.jpg]]
-[[images/sensorEnPlanta.jpg]] 
-
 # Some recomendations
 Use sockets! It's very useful if you want to change your arduino or whatever. Maybe one day you will want to use for another things ;)
 
