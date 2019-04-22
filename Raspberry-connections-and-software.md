@@ -45,3 +45,7 @@ Connect your RFM69 to raspberry 2/3
 
 And the final result is:
 [[images/raspberry-rfm69hw.jpg]] 
+
+# Install DomoticZ
+
+Install DomoticZ from [here](https://www.domoticz.com/wiki/Raspberry_Pi)
