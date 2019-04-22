@@ -4,7 +4,7 @@ I'll choose Minimal image based on Debian.
 
 If you are in Linux/Mac, use dd to copy img file into SD card. Remember umount your SD before execute dd command.
 
-`sudo dd bs=1m if=~/Downloads/<date>-raspbian-<version>.img of=/dev/rdisk[n]`
+```sudo dd bs=1m if=~/Downloads/<date>-raspbian-<version>.img of=/dev/rdisk[n]```
  
 One dd is finished, insert the SD card into raspberry and power on!
 Configure your lan and access to you raspberry through ssh.
@@ -13,7 +13,9 @@ Configure your lan and access to you raspberry through ssh.
 According to my sensors, we need enable SPI, to connect one RFM69HW and compile mysensors for raspberry with RFM69hw & ethernet support.
 To enable SPI, enter to your raspberry and run
 ```
-sudo raspi-config, Advanced -> SPI -> yes
+sudo raspi-config
+Interfacing Options
+SPI -> yes
 reboot
 ```
 Download mysensors
