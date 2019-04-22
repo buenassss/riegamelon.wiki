@@ -1,3 +1,11 @@
+# Install raspberry
+Download [raspbian](https://www.raspberrypi.org/downloads/raspbian/) from https://www.raspberrypi.org.
+I'll choose Minimal image based on Debian.
+
+If you are in Linux/Mac, use dd to copy img file into SD card
+
+`sudo dd bs=1m if=~/Downloads/<date>-raspbian-<version>.img of=/dev/rdisk[n]`
+ 
 # Raspberry gateway
 According to my sensors, we need enable SPI, to connect one RFM69HW and compile mysensors for raspberry with RFM69hw & ethernet support.
 To enable SPI, enter to your raspberry and run
