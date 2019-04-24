@@ -26,8 +26,14 @@ cd MySensors
 make
 sudo make install
 sudo systemctl enable mysgw.service
+sudo systemctl start mysgw.service
 ```
-Connect your RFM69 to raspberry 2/3
+
+If you need some logs in your system, you can set in
+```
+sudo nano /etc/mysensors.conf
+```
+# Connect your RFM69 to raspberry 2/3
 ![Raspberry pi 2/3 connections](https://www.mysensors.org/uploads/57c1a876f40891c215911e40/image/RP2_Pinout-v2.png)
 ![RFM69HW](https://www.mysensors.org/uploads/57c1a2411730a6c715b6b1b0/image/RFM69.png)
 
@@ -49,3 +55,5 @@ And the final result is:
 # Install DomoticZ
 
 Install DomoticZ from [here](https://www.domoticz.com/wiki/Raspberry_Pi)
+Once your DomoticZ is installed, you have to configure your system.
+[Howto configure DomoticZ with mysensors](https://www.domoticz.com/wiki/MySensors)
