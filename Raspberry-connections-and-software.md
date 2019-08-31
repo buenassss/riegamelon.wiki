@@ -1,8 +1,21 @@
+# Install raspberry
+Download [raspbian](https://www.raspberrypi.org/downloads/raspbian/) from https://www.raspberrypi.org.
+I'll choose Minimal image based on Debian.
+
+If you are in Linux/Mac, use dd to copy img file into SD card. Remember umount your SD before execute dd command.
+
+```sudo dd bs=1m if=~/Downloads/<date>-raspbian-<version>.img of=/dev/rdisk[n]```
+ 
+One dd is finished, insert the SD card into raspberry and power on!
+Configure your lan and access to you raspberry through ssh.
+
 # Raspberry gateway
 According to my sensors, we need enable SPI, to connect one RFM69HW and compile mysensors for raspberry with RFM69hw & ethernet support.
 To enable SPI, enter to your raspberry and run
 ```
-sudo raspi-config, Advanced -> SPI -> yes
+sudo raspi-config
+Interfacing Options
+SPI -> yes
 reboot
 ```
 Download mysensors
@@ -13,8 +26,14 @@ cd MySensors
 make
 sudo make install
 sudo systemctl enable mysgw.service
+sudo systemctl start mysgw.service
 ```
-Connect your RFM69 to raspberry 2/3
+
+If you need some logs in your system, you can set in
+```
+sudo nano /etc/mysensors.conf
+```
+# Connect your RFM69 to raspberry 2/3
 ![Raspberry pi 2/3 connections](https://www.mysensors.org/uploads/57c1a876f40891c215911e40/image/RP2_Pinout-v2.png)
 ![RFM69HW](https://www.mysensors.org/uploads/57c1a2411730a6c715b6b1b0/image/RFM69.png)
 
@@ -32,3 +51,9 @@ Connect your RFM69 to raspberry 2/3
 
 And the final result is:
 [[images/raspberry-rfm69hw.jpg]] 
+
+# Install DomoticZ
+
+Install DomoticZ from [here](https://www.domoticz.com/wiki/Raspberry_Pi)
+Once your DomoticZ is installed, you have to configure your system.
+[Howto configure DomoticZ with mysensors](https://www.domoticz.com/wiki/MySensors)
