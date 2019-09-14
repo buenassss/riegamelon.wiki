@@ -1,4 +1,4 @@
-# Manage humidity sensor battery
+# Monitor humidity sensor battery
 
 After some days controlling my humidity sensors, my mind does not understand why my batteries are not correctly managed. When I read the VCC that of my arduino, I always read 3.3v but my polimeter says that it was about 4.1v. What was happened? 
 
