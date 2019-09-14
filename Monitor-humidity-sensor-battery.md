@@ -11,3 +11,5 @@ The way to reduce this voltage is using a voltage divider.
 In my case, I use two resistors with the same capacity because by power supply was 3.7 litium battery and the maximum voltage was 4.2V (R1 == R2 == 10k ohm)
 
 [[images/tension-divider.jpg]]
+
+After you read the value in the arduino, you only need to undo the tension divider mathematically in your source code and you will have the real level of your battery
